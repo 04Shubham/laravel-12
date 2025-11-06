@@ -6,7 +6,7 @@
     <title>Registation</title>
 </head>
 <body>
-    <h1>Registation Page</h1>
+    <h1>Registation </h1>
     <form method="Post" action="{{route('register')}}">
         @csrf
         <div>
