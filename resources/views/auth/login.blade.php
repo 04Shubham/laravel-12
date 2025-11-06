@@ -6,7 +6,7 @@
     <title>login</title>
 </head>
 <body>
-    <h1>Login Page</h1>
+    <h1>Login </h1>
     <form method="Post" action="{{route('login')}}">
         @csrf
         <div>
